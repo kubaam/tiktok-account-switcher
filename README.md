@@ -15,7 +15,7 @@ Unofficial project. Not affiliated with, endorsed by, or supported by TikTok or 
 
 ## Quick start
 
-1. Get the code (or use **Code > Download ZIP** and extract it):
+1. Download the zip from the [latest release](https://github.com/kubaam/tiktok-account-switcher/releases/latest) and extract it, or clone the code:
 
    ```
    git clone https://github.com/kubaam/tiktok-account-switcher.git
@@ -90,3 +90,7 @@ No. It only deletes the saved copy. To end the session, log out on TikTok.
 ## Contributing
 
 Issues and pull requests are welcome.
+
+## License
+
+[MIT](LICENSE)
